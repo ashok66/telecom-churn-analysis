@@ -1,0 +1,6 @@
+driver,highest_group,highest_rate,lowest_group,lowest_rate,chi_square,df,p,cramers_v
+Contract,Month-to-month,29.3%,Two year,2.6%,310.3,2,<0.001,0.322
+Tenure band,0-12 months,32.1%,over 48 months,8.4%,170.0,3,<0.001,0.238
+Internet service,Fiber optic,27.3%,No,4.9%,161.3,2,<0.001,0.232
+Tech support,No,23.9%,No internet service,4.9%,108.9,2,<0.001,0.191
+Payment method,Electronic check,21.7%,Bank transfer,14.9%,15.0,3,>=0.001,0.071

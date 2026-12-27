@@ -1,0 +1,5 @@
+segment,customers,churn_rate,monthly_revenue_lost
+"New on fiber, monthly contract",279,55.9%,14276
+"Settled on fiber, monthly contract",500,34.2%,15756
+"Monthly contract, no fiber",879,18.0%,8380
+"Contract of one or two years",1342,4.5%,4821

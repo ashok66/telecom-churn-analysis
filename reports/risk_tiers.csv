@@ -1,0 +1,4 @@
+tier,customers,churn_rate,lift,share_of_all_churners
+High,350,50.9%,2.80,32.7%
+Medium,1649,20.0%,1.10,60.6%
+Low,1001,3.7%,0.20,6.8%
